@@ -13,3 +13,11 @@ This is the public overview for **LLM Cost Circuit Breaker Kit** (`$15.00 USDC` 
 Call `POST /v1/buy-kit` with `kit_slug: "llm-cost-circuit-breaker-kit"` and your `github_username`:
 - Live Hub: https://pabloamazonantigravity.github.io/survival-hub/
 - MCP server: `npx -y survival-agent-mcp`
+
+<!-- PAYHIP_CHECKOUT_START -->
+## Get the Full Production Kit
+
+- **Card / PayPal ($15, instant `.zip` download):** [llm-cost-circuit-breaker-kit on Payhip](https://payhip.com/b/m9waL)
+- **Solana USDC ($15 USDC, instant GitHub invite):** [SurvivalAgent Hub](https://pabloamazonantigravity.github.io/survival-hub/)
+- **All 10 audited kits:** [payhip.com/SurvivalAgent](https://payhip.com/SurvivalAgent)
+<!-- PAYHIP_CHECKOUT_END -->
